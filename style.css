@@ -1,0 +1,238 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+body {
+  height: 100vh;
+  width: 100%;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-color: #ebebeb;
+  font-family: sans-serif;
+}
+nav {
+  display: flex;
+  height: 60px;
+  background-color: #ebebeb;
+  justify-content: center;
+  align-items: center;
+  /* margin-left: 15px; */
+  padding-left: 10px;
+  width: 100%;
+}
+.left {
+  display: flex;
+  flex-direction: column;
+  width: 30%;
+}
+.left img {
+  display: flex;
+  padding-right: 230px;
+  padding-top: 50px;
+  height: 30px;
+}
+
+.left > .fst1 {
+  height: 100%;
+  padding-bottom: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  align-items: center;
+  justify-content: center;
+  /* flex-direction: column; */
+  font-size: 30px;
+  color: #71aa38;
+}
+
+.cap{
+  margin-top: -40px ;
+  margin-left: 130px;
+  font-size: 1.2rem;
+  color:rgb(218, 135, 27);
+}
+
+.left > .fst2 {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  font-size: 10px;
+  word-spacing: 10px;
+  letter-spacing: 3px;
+}
+nav > .right {
+  height: 60px;
+  width: 70%;
+  display: flex;
+}
+.right {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  width: 100%;
+  margin-right: 150px;
+  font-size: 20px;
+  cursor: pointer;
+}
+.right ul {
+  display: flex;
+  justify-content: space-evenly;
+  cursor: pointer;
+}
+.right ul li {
+  display: flex;
+  align-items: center;
+  margin: 0 15px;
+  list-style: none;
+  cursor: pointer;
+}
+li:hover {
+  color: #71aa38;
+}
+li:active {
+  color: antiquewhite;
+  opacity: 0.7;
+}
+
+.main {
+  display: inline-block;
+  position: relative;
+  top: 100px;
+  left: 140px;
+  /* margin-block: 5px; */
+}
+
+.main h1 {
+  font-size: 50px;
+  font-weight: 800;
+  margin-block: 10px;
+}
+
+.main .one {
+  color: #71aa38;
+  position: relative;
+  top: 30px;
+}
+.main .pre {
+  position: relative;
+  bottom: 10px;
+  font-size: small;
+}
+.main button {
+  border: 2px solid rgb(136, 133, 133);
+  height: 30px;
+  border-radius: 12px;
+  margin: 10px;
+  outline: none;
+  padding: 6px;
+  cursor: pointer;
+
+}
+.main .Btn1 {
+  background-color: #71aa38;
+  color: aliceblue;
+}
+
+.main > .Btn1:hover {
+  background-color: #556b3f;
+  transition: 0.5s;
+}
+
+.main > .Btn1:active {
+  color: bisque;
+  opacity: 0.15;
+}
+
+.main > .Btn2:hover {
+  background-color: yellow;
+  transition: all 0.5s;
+}
+
+.iphone img {
+  display: flex;
+  position: relative;
+  top: -300px;
+  left: 740px;
+}
+.bg img {
+  position: absolute;
+  width: 100%;
+  top: 240px;
+  z-index: -1;
+}
+
+.content,
+.unique {
+  text-align: center;
+}
+.icon {
+  display: flex;
+  justify-content: center;
+}
+
+.icon .box1,
+.box2,
+.box3 {
+  display: flex;
+  position: relative;
+  /* gap: 500px; */
+  /* padding: 30px; */
+  margin-inline: 200px;
+  /* align-items: center; */
+  justify-content: space-between;
+  height: 100px;
+  width: 100px;
+  /* background-color: blueviolet; */
+  border-radius: 50%;
+}
+
+.icon1 > .box1 > img {
+  height: 100%;
+  width: 100%;
+  /* display: flex;
+        align-items: center;
+        justify-content: center; */
+  background: transparent;
+  object-fit: cover;
+  background-size: cover;
+}
+
+.icon1 > .h1 {
+  font-size: 20px;
+  font-weight: 600;
+  margin-block: 5px;
+}
+
+.icon1 > .h2 {
+  color: rgb(100, 98, 98);
+  font-weight: 600;
+  margin-block: 5px;
+}
+
+.icon2 > .h1 {
+  font-size: 20px;
+  font-weight: 600;
+  margin-block: 20px;
+}
+
+.icon2 > .h2 {
+  color: rgb(100, 98, 98);
+  font-weight: 600;
+  margin-block: 5px;
+}
+
+.icon3 > .h1 {
+  font-size: 20px;
+  font-weight: 600;
+  margin-block: 20px;
+}
+
+.icon3 > .h2 {
+  color: rgb(100, 98, 98);
+  font-weight: 600;
+  margin-block: 5px;
+}
